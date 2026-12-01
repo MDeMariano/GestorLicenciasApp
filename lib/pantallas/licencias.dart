@@ -66,7 +66,7 @@ class _PantallaLicenciasState extends State<PantallaLicencias> {
       );
       if (!mounted) return;
       // si al borrar se queda vacía una página que no es la primera, retrocede
-      if (r.contenido.isEmpty && _pagina > 0) return _cargar(pagina: _pagina - 1);
+      if (r.contenido.isEmpty && _pagina > 0) return await _cargar(pagina: _pagina - 1);
       setState(() {
         _resultado = r;
         _error = null;
