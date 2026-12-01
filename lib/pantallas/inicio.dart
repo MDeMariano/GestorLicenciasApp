@@ -54,7 +54,7 @@ class _PantallaInicioState extends State<PantallaInicio> {
             labelType: NavigationRailLabelType.all,
             leading: Padding(
               padding: const EdgeInsets.symmetric(vertical: 12),
-              child: Icon(Icons.verified_user, size: 32, color: Theme.of(context).colorScheme.primary),
+              child: Image.asset('assets/icono/icono.png', width: 40, height: 40, filterQuality: FilterQuality.medium),
             ),
             trailing: Expanded(
               child: Align(

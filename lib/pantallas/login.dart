@@ -84,7 +84,7 @@ class _PantallaLoginState extends State<PantallaLogin> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        Icon(Icons.vpn_key_rounded, size: 48, color: esquema.primary),
+                        Center(child: Image.asset('assets/icono/icono.png', width: 72, height: 72, filterQuality: FilterQuality.medium)),
                         const SizedBox(height: 12),
                         Text(
                           'Gestor de Licencias',
